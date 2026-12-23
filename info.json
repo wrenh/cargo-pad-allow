@@ -1,0 +1,10 @@
+{
+  "name": "cargo-pad-allow",
+  "version": "0.1.4",
+  "title": "Cargo pad allow",
+  "author": "MustBeZipTied",
+  "description": "Toggle logistic robot pickups from each cargo landing pad's main inventory without changing trash collection.",
+  "homepage": "https://github.com/wrenh/cargo-pad-allow",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.0", "space-age >= 2.1.0"]
+}

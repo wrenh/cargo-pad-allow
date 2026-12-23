@@ -1,0 +1,7 @@
+The file thumbnail.png is a resized, square-padded version of the screenshot
+supplied by the mod author, showing Factorio's cargo landing pad.
+
+Factorio artwork is copyright Wube Software Ltd. It is not covered by this
+mod's MIT license. It is included for use with this Factorio mod under Wube's
+modding permissions:
+https://factorio.com/terms-of-service

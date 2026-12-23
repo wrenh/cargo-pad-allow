@@ -1,0 +1,33 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.4
+Date: 2026-12-23
+  Features:
+    - Add the same floating-window lock button, icons and tooltips as Logistic Request Editor.
+    - Remember the lock state per player across docking and reopening without changing the window position or pad settings.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.3
+Date: 2026-12-23
+  Changes:
+    - Change the internal mod ID to cargo-pad-allow to avoid an unrelated Mod Portal mod's name.
+    - Keep native per-pad pickup settings unchanged; window placement preferences start fresh under the new ID.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.2
+Date: 2026-12-22
+  Changes:
+    - Rename the displayed mod to Cargo pad allow while retaining its internal ID and saved settings.
+  Graphics:
+    - Add a 144x144 cargo landing pad thumbnail, resized without cropping or stretching the supplied screenshot.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.1
+Date: 2026-12-21
+  Features:
+    - Rename the pane to Logistics and add Left, Right, Above, Below, Floating and Center placement controls.
+    - Remember placement and dragged floating position per player without changing any pad's pickup setting.
+    - Keep floating controls reachable after display changes and close them with the landing pad window.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-12-21
+  Features:
+    - Add an Allow inventory pickups checkbox beside each cargo landing pad's native window.
+    - Default to enabled and preserve each pad's setting across save/load without changing trash collection.
+    - Synchronize players viewing the same landing pad without background polling.
